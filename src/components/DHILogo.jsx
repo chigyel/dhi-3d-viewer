@@ -8,7 +8,7 @@ export default function DHILogo() {
   return (
     <primitive
       object={scene}
-      scale={1}
+      scale={2}
       position={[0, 0, 0]}
     />
   );
